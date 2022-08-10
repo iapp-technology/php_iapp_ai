@@ -11,9 +11,9 @@ class imageremovalTest extends TestCase{
     {
       $actual = new api;
       $actual-> apikey($GLOBALS['apikey']);
-      $result = $actual->img_bg_removal("media/face.jpg");
+      $result = $actual->img_bg_removal("media/imgbg.txt");
       
-      $this->assertEquals($result, $result, "Image BG Removal API is not working");
+      $this->assertObjectHasAttribute("result", $result);
     }
     
 }

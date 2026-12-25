@@ -293,7 +293,7 @@ class api{
   }
   public function power_ocr($filepath){
     $request = new HTTP_Request2();
-    $request->setUrl('https://titipakorn.xyz/ocr/api/predict/ocr_detect/');
+    $request->setUrl('https://api.iapp.co.th/v3/store/smart-city/power-meter-and-water-meter/base64');
     $request->setMethod(HTTP_Request2::METHOD_POST);
     $request->setConfig(array(
       'follow_redirects' => TRUE

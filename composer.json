@@ -2,7 +2,7 @@
     
     "name": "iapp-ai/iapp-php-composer",
     "description": "iApp AI APIs PHP Composer Package",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "homepage": "https://github.com/iapp-technology/php_iapp_ai",
     "keywords": [
         "iapp",
